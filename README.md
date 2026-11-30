@@ -215,3 +215,7 @@ These scripts are intended for research and reproducible data-analysis workflows
 ## License
 
 No open-source license is currently provided. Approval should be obtained from the supervising laboratory or principal investigator before the repository is made public or the scripts are authorized for external reuse.
+
+## RNA-seq workflows
+
+See the [RNA-seq workflow and file guides](rna_seq/workflows/) for GEO/SRA acquisition, SCAN-B and GSE183019 correlations, Slurm launchers, preprocessing notebooks, and synthetic input examples.
