@@ -1,20 +1,20 @@
 # RNA-seq analysis
 
 - [RNA-seq workflow guides](workflows/README.md) cover GEO and SRA acquisition, expression preprocessing, gene correlations, Slurm jobs, and results conversion.
-- [GSE201284 analysis script](GSE201284/scripts/GSE201284_all_feature_correlations.py) computes pairwise Pearson correlations within groups defined by sample metadata.
-- [GSE201284 Slurm launcher](GSE201284/scripts/GSE201284.sh) provides a cluster job template. Set the project path, Python environment, input files, and cluster settings before submitting it.
+- [GSE201284 analysis script](workflows/GSE201284/scripts/GSE201284_all_feature_correlations.py) computes pairwise Pearson correlations within groups defined by sample metadata.
+- [GSE201284 Slurm launcher](workflows/GSE201284/scripts/GSE201284.sh) provides a cluster job template. Set the project path, Python environment, input files, and cluster settings before submitting it.
 
 ## Run the GSE201284 example
 
-The [expression matrix](GSE201284/raw_files/GSE201284_processed_TPM_sample.txt) and [metadata table](GSE201284/raw_files/sample_metadata_sample.tsv) are entirely synthetic. The metadata field `expression_sample_id` matches the sample columns in the matrix. The required `geo_accession` field uses fictional IDs in this example.
+The [expression matrix](workflows/GSE201284/raw_files/GSE201284_processed_TPM_sample.txt) and [metadata table](workflows/GSE201284/raw_files/sample_metadata_sample.tsv) are entirely synthetic. The metadata field `expression_sample_id` matches the sample columns in the matrix. The required `geo_accession` field uses fictional IDs in this example.
 
 Run from the repository root.
 
 ```bash
 python -m pip install numpy pandas scipy
-python rna_seq/GSE201284/scripts/GSE201284_all_feature_correlations.py \
-  --tpm rna_seq/GSE201284/raw_files/GSE201284_processed_TPM_sample.txt \
-  --metadata rna_seq/GSE201284/raw_files/sample_metadata_sample.tsv \
+python rna_seq/workflows/GSE201284/scripts/GSE201284_all_feature_correlations.py \
+  --tpm rna_seq/workflows/GSE201284/raw_files/GSE201284_processed_TPM_sample.txt \
+  --metadata rna_seq/workflows/GSE201284/raw_files/sample_metadata_sample.tsv \
   --output-root /tmp/GSE201284_example \
   --max-genes 3
 ```

@@ -11,6 +11,7 @@ This folder contains UALCAN research code for acquiring public expression datase
 | [Notebooks](notebooks/) | Expression preprocessing and correlation experiments |
 | [Pipeline scaffold](pipeline-scaffold/) | Configuration and logging for the proposed modular pipeline |
 | [Synthetic inputs](samples/) | Small examples of the local table formats |
+| [GSE201284](GSE201284/) | Study-specific Pearson correlation script, Slurm launcher, and synthetic inputs |
 
 Install the Python dependencies inside a virtual environment.
 
