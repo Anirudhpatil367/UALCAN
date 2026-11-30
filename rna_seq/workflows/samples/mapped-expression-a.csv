@@ -1,0 +1,4 @@
+Gene,Annotation,GSM000001,GSM000002,GSM000003,GSM000004,GSM000005
+GENE1,synthetic,1,2,3,4,5
+GENE2,synthetic,2,4,6,7,11
+GENE3,synthetic,8,6,5,2,1
