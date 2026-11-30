@@ -1,0 +1,13 @@
+geo_accession	expression_sample_id	source_name_ch1	disease_state	preoperative_psa	patient_gleason_score	race	pathologic_stage	age	5_year_disease_status	sample_type
+DEMO_001	SYN_001	synthetic tissue	cancer	3	3+4	Synthetic group A	T2	56	No recurrence	synthetic sample
+DEMO_002	SYN_002	synthetic tissue	cancer	4	3+4	Synthetic group A	T2	57	No recurrence	synthetic sample
+DEMO_003	SYN_003	synthetic tissue	cancer	5	3+4	Synthetic group A	T2	58	No recurrence	synthetic sample
+DEMO_004	SYN_004	synthetic tissue	cancer	6	3+4	Synthetic group A	T2	55	No recurrence	synthetic sample
+DEMO_005	SYN_005	synthetic tissue	cancer	7	3+4	Synthetic group A	T2	56	No recurrence	synthetic sample
+DEMO_006	SYN_006	synthetic tissue	cancer	8	3+4	Synthetic group A	T2	57	No recurrence	synthetic sample
+DEMO_007	SYN_007	synthetic tissue	normal	9	3+3	Synthetic group B	T3	68	No recurrence	synthetic sample
+DEMO_008	SYN_008	synthetic tissue	normal	10	3+3	Synthetic group B	T3	65	No recurrence	synthetic sample
+DEMO_009	SYN_009	synthetic tissue	normal	11	3+3	Synthetic group B	T3	66	No recurrence	synthetic sample
+DEMO_010	SYN_010	synthetic tissue	normal	12	3+3	Synthetic group B	T3	67	No recurrence	synthetic sample
+DEMO_011	SYN_011	synthetic tissue	normal	13	3+3	Synthetic group B	T3	68	No recurrence	synthetic sample
+DEMO_012	SYN_012	synthetic tissue	normal	14	3+3	Synthetic group B	T3	65	No recurrence	synthetic sample
